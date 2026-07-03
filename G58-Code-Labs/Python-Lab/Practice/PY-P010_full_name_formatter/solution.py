@@ -1,15 +1,17 @@
-# Variables: person's first and last name
+# Variable: person's first name
 first_name = "John"
+
+# Variable: person's last name
 last_name = "Smith"
 
-# Processing: combine the names with a space
+# Processing: combine first and last name with a space
 full_name = first_name + " " + last_name
 
-# Output: display the names
+# Output: display name details
 print("First Name:", first_name)
 print("Last Name:", last_name)
 
-print()
+print()  # blank line for readability
 
 print("Full Name:", full_name)
 
