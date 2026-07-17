@@ -1,5 +1,3 @@
-# README.md
-
 # PY-P002 — Age Calculator
 
 **Level:** Beginner • **Time:** 10 min
