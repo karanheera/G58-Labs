@@ -1,25 +1,14 @@
 {
-  "name": "G58-Labs/N8N001_hello_world_workflow",
+  "name": "G58-Labs/N8-P001_first_workflow",
   "nodes": [
-    {
-      "parameters": {},
-      "type": "n8n-nodes-base.manualTrigger",
-      "typeVersion": 1,
-      "position": [
-        -256,
-        -16
-      ],
-      "id": "38181669-d619-4085-bd49-f97c97cd2372",
-      "name": "When clicking ‘Execute workflow’"
-    },
     {
       "parameters": {
         "assignments": {
           "assignments": [
             {
-              "id": "a54a736c-fd29-41bc-bc86-97eeb3c58785",
+              "id": "27c0bf8e-8689-4e6b-8709-603b42cf1afc",
               "name": "message",
-              "value": "Hello World",
+              "value": "Hello Automation",
               "type": "string"
             }
           ]
@@ -29,20 +18,31 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        -48,
-        -16
+        64,
+        -32
       ],
-      "id": "20642207-f56b-45cd-a5f2-82e7b02d22db",
-      "name": "Edit Fields"
+      "id": "7f0e2d34-6941-496e-bb99-3bff158247c3",
+      "name": "Set"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -304,
+        -32
+      ],
+      "id": "93f2611a-e744-4307-a0a6-4adea97b5315",
+      "name": "Manual-Trigger"
     }
   ],
   "pinData": {},
   "connections": {
-    "When clicking ‘Execute workflow’": {
+    "Manual-Trigger": {
       "main": [
         [
           {
-            "node": "Edit Fields",
+            "node": "Set",
             "type": "main",
             "index": 0
           }
@@ -56,7 +56,7 @@
     "binaryMode": "separate",
     "availableInMCP": false
   },
-  "versionId": "ef9c9db6-da2a-4eef-a9a4-104ed66541e8",
+  "versionId": "8b6131bd-83d4-4c93-bcf2-ff2463625ac5",
   "meta": {
     "instanceId": "7f864ed5d9b543f15daada94c96e8cf56d9190d404cb954e78ed2a49497d3768"
   },
