@@ -1,5 +1,3 @@
-# README.md
-
 # PY-P004 — Distance Unit Converter
 
 **Level:** Beginner • **Time:** 10 min
