@@ -1,0 +1,77 @@
+{
+  "name": "G58-Labs/N8-P002_simple_data_flow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -288,
+        -32
+      ],
+      "id": "462d58aa-839e-42a1-9ae8-81b8d39d0f4e",
+      "name": "Manual Trigger"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "fbb70eee-aa39-426c-b3b7-87c9227f387a",
+              "name": "customerName",
+              "value": "Karan",
+              "type": "string"
+            },
+            {
+              "id": "c4fb484d-16b4-4259-9e7f-d4d936a91246",
+              "name": "customerEmail",
+              "value": "karan@example.com",
+              "type": "string"
+            },
+            {
+              "id": "c8556c56-877a-46c0-b3a7-6d7df26f7ea7",
+              "name": "orderStatus",
+              "value": "New",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -80,
+        -32
+      ],
+      "id": "ab3f4abf-6b41-4573-891c-7b9d8de9f11f",
+      "name": "Customer"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Customer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "2843d586-41c1-49a2-9a24-01759bd0961b",
+  "meta": {
+    "instanceId": "7f864ed5d9b543f15daada94c96e8cf56d9190d404cb954e78ed2a49497d3768"
+  },
+  "nodeGroups": [],
+  "id": "zI111SY8gd4YQghE",
+  "tags": []
+}
