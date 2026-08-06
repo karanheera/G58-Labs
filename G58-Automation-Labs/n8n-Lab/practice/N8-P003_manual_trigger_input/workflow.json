@@ -1,0 +1,78 @@
+{
+  "name": "G58-Labs/N8-P003_manual_trigger_input",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -288,
+        -32
+      ],
+      "id": "d47aac46-be50-412e-9d5e-7485325f43aa",
+      "name": "Start Workflow"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "fbb70eee-aa39-426c-b3b7-87c9227f387a",
+              "name": "customerName",
+              "value": "Alice Johnson",
+              "type": "string"
+            },
+            {
+              "id": "c4fb484d-16b4-4259-9e7f-d4d936a91246",
+              "name": "customerEmail",
+              "value": "alice@example.com",
+              "type": "string"
+            },
+            {
+              "id": "c8556c56-877a-46c0-b3a7-6d7df26f7ea7",
+              "name": "ticketSubject",
+              "value": "Password Reset",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -80,
+        -32
+      ],
+      "id": "1c6c2f6b-58fd-4bcf-8eab-c269898851fb",
+      "name": "Enter Customer Details"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Start Workflow": {
+      "main": [
+        [
+          {
+            "node": "Enter Customer Details",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "f8ace776-3d22-43cb-b5dd-7fa612e761a9",
+  "meta": {
+    "instanceId": "7f864ed5d9b543f15daada94c96e8cf56d9190d404cb954e78ed2a49497d3768"
+  },
+  "nodeGroups": [],
+  "id": "f7hHESu2EiVkZQoI",
+  "tags": []
+}
