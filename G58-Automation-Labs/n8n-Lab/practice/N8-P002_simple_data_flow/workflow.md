@@ -64,8 +64,8 @@ Example output:
 
 ```json
 {
-  "customerName": "Rahul",
-  "customerEmail": "rahul@example.com",
+  "customerName": "Karan",
+  "customerEmail": "Karan@example.com",
   "orderStatus": "New"
 }
 ```
