@@ -175,7 +175,7 @@ Good automation builders think about the journey of data, not just the list of n
 
 # 10. Solution
 
-**[workflow.json](./workflow.json)**
+**[workflow.md](./workflow.md)**
 
 Try building the workflow yourself first, then compare your approach with the solution.
 
