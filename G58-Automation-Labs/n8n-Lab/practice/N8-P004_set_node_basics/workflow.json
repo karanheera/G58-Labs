@@ -1,0 +1,118 @@
+{
+  "name": "G58-Labs/N8-P004_set_node_basics",
+  "nodes": [
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "e68b72c5-d251-4388-b5bf-7b2317a0a954",
+              "name": "name",
+              "value": "Rahul Sharma",
+              "type": "string"
+            },
+            {
+              "id": "46699c35-083d-4dd5-b522-81193e628db3",
+              "name": "email",
+              "value": "rahul@example.com",
+              "type": "string"
+            },
+            {
+              "id": "1f372b76-c87f-49c6-aa69-6bc5393a8be3",
+              "name": "order_status",
+              "value": "Processing",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        224,
+        0
+      ],
+      "id": "f25801aa-74e4-46bb-b5d9-fb697755e961",
+      "name": "Create Customer Data"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "380c26f1-256c-451b-9eed-6b76f50a91d4",
+      "name": "Manual Trigger"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "2aeceff2-a3f9-43bc-b5be-d4e9276bb74f",
+              "name": "order_status",
+              "value": "Shipped",
+              "type": "string"
+            },
+            {
+              "id": "190ff6cb-46c0-4434-b261-725b036bf096",
+              "name": "priority",
+              "value": "High",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        448,
+        0
+      ],
+      "id": "fbf2b010-9c8b-40a3-a9e1-419a64288fa4",
+      "name": "Update Order Data"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Create Customer Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Customer Data": {
+      "main": [
+        [
+          {
+            "node": "Update Order Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "c1e986dc-1bdf-4768-a6fd-7656a34af36a",
+  "meta": {
+    "instanceId": "0e0090b9ffab0008bf0cbaa5abf848fca5cd6c63e341a8dc26b25adf025b2669"
+  },
+  "nodeGroups": [],
+  "id": "oVVCCvf7oxjdoH1F",
+  "tags": []
+}
